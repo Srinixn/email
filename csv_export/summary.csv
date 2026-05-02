@@ -1,0 +1,5 @@
+Vendor Name,Invoice Date,Invoice Number,Total Amount,Currency,Status,Source File,Extraction Method
+"TECH SOLUTIONS LLC
+Order Co",2024-01-20,Confirmation,5740.0,USD,Processed,order_techsolutions_5678.pdf,pdfplumber
+GLOBAL SUPPLIES INC.,2024-01-25,Invoice,390.0,USD,Processed,bill_globalsupplies_999.pdf,pdfplumber
+ACME Corp,2024-01-15,Invoice,410.0,USD,Processed,invoice_acme_001.pdf,pdfplumber
